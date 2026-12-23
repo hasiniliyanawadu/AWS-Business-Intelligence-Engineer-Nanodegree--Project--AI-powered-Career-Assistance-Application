@@ -1,16 +1,14 @@
-# AWS-Business-Intelligence-Engineer-Nanodegree--Project--AI-powered-Career-Assistance-Application
-AI-powered career coach assistance application project for the Udacity AWS Business Intelligence Engineer Nanodegree, including course catalogs, sample CVs/JDs, access control configs, and workflow screenshots.
-
-# An AI-Powered Career Coach Assistance Application
+# Udacity AWS AI ML Scholarship Program <br> Future AWS Business Intelligence Engineer Nanodegree
+# Project: An AI-Powered Career Coach Assistance Application
 
 A project submission for the **Udacity — AWS Business Intelligence Engineer Nanodegree**, focused on supporting career coaching workflows with course catalogs, access control configurations, sample resumes and job descriptions, training plans, and implementation screenshots.
 
 ## Project Structure
 
-Based on the contents of `ai-powered-coach-assistance-app-main/`:
+Based on the contents of `Project_Ai powered Coach Assistance App/` in the repository:
 
 ```text
-ai-powered-coach-assistance-app-main/
+Project_Ai powered Coach Assistance App/
 ├── CODEOWNERS
 ├── LICENSE.txt
 ├── README.md
@@ -63,20 +61,20 @@ ai-powered-coach-assistance-app-main/
 
 ## Included Files
 
-- **`Project/personalized_training_plan.md` & `Project/readme.md`**: Training plan and project documentation inside the `Project/` folder.
-- **Course Catalogs & Data (`course_catalog.json`, `public_course_catalog.json`, `Project/Data/`)**: JSON course catalogs, training catalog URLs, and PDF catalogs (including `Additional-Course-Catalog-*.pdf` and `Medicine-Course-Catalog-*.pdf`).
-- **Sample Documents (`Project/`)**: Sample CVs (`Sample - CV - 01.docx` through `03.docx`) and job descriptions (`Sample - Job Description 01.docx`, `02.docx`).
-- **Access Control & Configurations (`course_access_acl.json`, `Project/Data/Security/course_access_acl.json`, `CODEOWNERS`, `LICENSE.txt`)**: Access control lists and repository metadata.
-- **Workflow & Setup Screenshots**: Visual captures covering S3 syncing, schedules, access rules, blocked words, custom tags, and coach views.
-- **`starter/README.md`**: Starter reference notes.
+- **`Project/personalized_training_plan.md` & `Project/readme.md`**: Training plan and project documentation inside the `Project/` folder
+- **Course Catalogs & Data (`course_catalog.json`, `public_course_catalog.json`, `Project/Data/`)**: JSON course catalogs, training catalog URLs, and PDF catalogs (including `Additional-Course-Catalog-*.pdf` and `Medicine-Course-Catalog-*.pdf`)
+- **Sample Documents (`Project/`)**: Sample CVs (`Sample - CV - 01.docx` through `03.docx`) and job descriptions (`Sample - Job Description 01.docx`, `02.docx`)
+- **Access Control & Configurations (`course_access_acl.json`, `Project/Data/Security/course_access_acl.json`, `CODEOWNERS`, `LICENSE.txt`)**: Access control lists and repository metadata
+- **Workflow & Setup Screenshots**: Visual captures covering S3 syncing, schedules, access rules, blocked words, custom tags, and coach views
+- **`starter/README.md`**: Starter reference notes
 
 ## Getting Started
 
-1. **Extract and enter the project folder**
-   Unzip `4582488-an-ai-powered-career-coach-assistance-application.zip` and navigate into the project directory:
+1. **Access the project folder in the repository**
+   Browse or clone the repository and open `Project_Ai powered Coach Assistance App`:
    ```bash
-   unzip 4582488-an-ai-powered-career-coach-assistance-application.zip
-   cd ai-powered-coach-assistance-app-main
+   git clone [https://github.com/hasiniliyanawadu/AWS-Business-Intelligence-Engineer-Nanodegree--Project--AI-powered-Career-Assistance-Application.git](https://github.com/hasiniliyanawadu/AWS-Business-Intelligence-Engineer-Nanodegree--Project--AI-powered-Career-Assistance-Application.git)
+   cd "AWS-Business-Intelligence-Engineer-Nanodegree--Project--AI-powered-Career-Assistance-Application/Project_Ai powered Coach Assistance App"
    ```
 
 2. **Explore the project files and documentation**
@@ -95,9 +93,8 @@ git remote add origin [https://github.com/hasiniliyanawadu/AWS-Business-Intellig
 git push -u origin main
 ```
 
-*(Note: The archive is ~33.2 MB compressed / ~42.6 MB uncompressed, and each individual file—including the largest PDF at ~13.2 MB—is well under GitHub's 100 MB per-file limit. Pushing via Git from your terminal is recommended over browser upload for smooth folder handling.)*
+*(Note: Individual files—including the largest PDF at ~13.2 MB—are well under GitHub's 100 MB per-file limit. Pushing via Git from your terminal is recommended over browser upload for smooth folder handling.)*
 
 ## Acknowledgments
 
 - **AWS AI & ML Scholarship Program** and **Udacity** (*AWS Business Intelligence Engineer Nanodegree*) for the project starter materials and guidelines.
-````[cite: 5]
